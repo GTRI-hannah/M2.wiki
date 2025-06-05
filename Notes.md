@@ -1,5 +1,9 @@
 # MS Thesis
 
+June 5
+* tbd
+* rewrite problem 1, problem 2
+
 May 22
 * Given an SLP with one gate, the determinant gate, going from $\mathbf{F}^{n^2} \rightarrow \mathbf{F}$, return the SLP computing the given SLP of the determinant and the Jacobian of the determinant with respect to the inputs. 
 
