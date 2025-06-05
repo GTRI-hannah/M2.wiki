@@ -1,7 +1,7 @@
 # MS Thesis
 
 June 5
-* tbd
+* tbd w/ HGate (look at diff function, DetGate); goal is to have gate with multiple outputs
 * rewrite problem 1, problem 2
 
 May 22
